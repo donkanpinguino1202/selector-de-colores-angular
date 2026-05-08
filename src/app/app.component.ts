@@ -1,13 +1,14 @@
 import { Component } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+import { PantallaCambioComponent } from './pantalla-cambio/pantalla-cambio.component';
+import { BotonesComponent } from './botones/botones.component';
 
 @Component({
   selector: 'app-root',
   standalone: true,
-  imports: [RouterOutlet],
+  imports: [PantallaCambioComponent, BotonesComponent],
   templateUrl: './app.component.html',
-  styleUrl: './app.component.scss'
+  styleUrls: ['./app.component.scss']
 })
-export class AppComponent {
-  title = 'colores';
+export class AppComponent {color: string = 'white';
+  cambiarColor(colorNuevo: string) {this.color = colorNuevo;}
 }
